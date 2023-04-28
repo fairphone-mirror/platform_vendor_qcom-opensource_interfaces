@@ -64,6 +64,8 @@ enum PostProcType : int32_t
 {
     /** YUV2Jpeg Conversion */
     JPEG        = 0,
+    /** Bayer2YUV Conversion */
+    B2Y        = 1,
 };
 
 /* This struct contains WxH parameters */
