@@ -26,7 +26,7 @@
 #IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 # Postproc HIDL interface
-8e82153c316275c570e7e803be447308745dfd84a8ef19c26e4f66e38612b27b vendor.qti.hardware.camera.postproc@1.0::types
+2b573c22db3f46f7ecd3cb4a71f33b484dcbfbd812d6197b9192d9b29c5cd2c3 vendor.qti.hardware.camera.postproc@1.0::types
 1f128a60e07e9750d93ba106e74cd2ab38268994ca8c53816659ae2abce31176 vendor.qti.hardware.camera.postproc@1.0::IPostProcService
 129c97e20ef36e8ac4ec9b2b8a2083849bc5932a62e434af2eb977f1ab8594db vendor.qti.hardware.camera.postproc@1.0::IPostProcServiceCallBacks
 df8ddeff86819bb9775c2d1ee4c6d3adb55f1c9c9964d730f99d37136b0a2f5d vendor.qti.hardware.camera.postproc@1.0::IPostProcSession
