@@ -14,10 +14,10 @@ struct ControllerAddOnFeatures {
     uint16_t product_id;
     uint16_t rsp_version;
     uint8_t feat_mask_len;
-    uint8_t[8] features;
+    vec<uint8_t> features;
 };
 
 struct HostAddOnFeatures {
     uint8_t feat_mask_len;
-    uint8_t[8] features;
+    vec<uint8_t> features;
 };
